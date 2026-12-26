@@ -1,0 +1,121 @@
+﻿#EXTM3U
+#EXTINF:-1 tvg-id="ARD.de" tvg-name="Das Erste" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/DAS ERSTE.png" group-title="DE",Das Erste
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025123&extension=ts&play_token=kdQG4NAgSL
+#EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ZDF.png" group-title="DE",ZDF
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025124&extension=ts&play_token=WpOV7fPn5t
+#EXTINF:-1 tvg-id="mdr.de" tvg-name="MDR" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/MDR.png" group-title="DE",MDR
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025167&extension=ts&play_token=SBrDkf1HEk
+#EXTINF:-1 tvg-id="SAT1.de" tvg-name="SAT.1" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/SAT.1.png" group-title="DE",SAT.1
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025126&extension=ts&play_token=PnW1oTtbcu
+#EXTINF:-1 tvg-id="RTL.de" tvg-name="RTL" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/RTL.png" group-title="DE",RTL
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025125&extension=ts&play_token=AkbrpKUexh
+#EXTINF:-1 tvg-id="RTLZWEI.de" tvg-name="RTLZwei" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/RTLZWEIHD.png" group-title="DE",RTL II
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=425&extension=ts&play_token=wMnTKwLSkS
+#EXTINF:-1 tvg-id="KabelEins.de" tvg-name="Kabel Eins" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/KABEL EINS.png" group-title="DE",Kabel Eins
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025129&extension=ts&play_token=Dp9Dl6C9RD
+#EXTINF:-1 tvg-id="ProSieben.de" tvg-name="Pro Sieben" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/PROSIEBEN.png" group-title="DE",Pro Sieben
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025127&extension=ts&play_token=VkxmrHS5tI
+#EXTINF:-1 tvg-id="VOX.de" tvg-name="VOX" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/VOX.png" group-title="DE",VOX
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025128&extension=ts&play_token=8C3Vfw4Qkg
+#EXTINF:-1 tvg-id="SuperRTL.de" tvg-name="Super RTL" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/KINDER/SUPER RTL.png" group-title="DE",Super RTL
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025192&extension=ts&play_token=TxyOZShPPr
+#EXTINF:-1 tvg-id="Tele5.de" tvg-name="Tele 5" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/TELE 5.png" group-title="DE",Tele 5
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025135&extension=ts&play_token=C0EFiKDMrr
+#EXTINF:-1 tvg-id="NITRO.de" tvg-name="RTLNitro" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/NITRO.png" group-title="DE",nitro
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025143&extension=ts&play_token=be9PtaBRIM
+#EXTINF:-1 tvg-id="DMAX.de" tvg-name="DMax" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/DMAX.png" group-title="DE",DMAX
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025160&extension=ts&play_token=yLMYnpYgSf
+#EXTINF:-1 tvg-id="sixx.de" tvg-name="Sixx" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/SIXX.png" group-title="DE",sixx
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025147&extension=ts&play_token=S9oCzwxIBe
+#EXTINF:-1 tvg-id="ComedyCentral.de" tvg-name="Comedy Central" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/COMEDY CENTRAL.png" group-title="DE",Comedy Central
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025224&extension=ts&play_token=IbyOzFQ7xg
+#EXTINF:-1 tvg-id="KabelEinsCLASSICS.de" tvg-name="Kabel Eins Classics" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/KABEL EINS CLASSICS.png" group-title="DE",Kabel Eins Classics
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025155&extension=ts&play_token=VscP4zLWY6
+#EXTINF:-1 tvg-id="KabelEinsDoku.de" tvg-name="Kabel Eins Doku" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/KABEL EINS DOKU.png" group-title="DE",Kabel Eins Doku
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025151&extension=ts&play_token=GXZVI5y2uB
+#EXTINF:-1 tvg-id="ProSiebenFun.de" tvg-name="Pro Sieben FUN" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/PROSIEBEN FUN.png" group-title="DE",Pro Sieben FUN
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025156&extension=ts&play_token=clwMDBbKSn
+#EXTINF:-1 tvg-id="ProSiebenMaxx.de" tvg-name="Pro Sieben MAXX" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/PROSIEBEN MAXX.png" group-title="DE",Pro Sieben MAXX
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025141&extension=ts&play_token=WMhFrDLrYd
+#EXTINF:-1 tvg-id="VOXup.de" tvg-name="VOX up" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/VOXUP.png" group-title="DE",VOX up
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025148&extension=ts&play_token=R2ocXYgSvF
+#EXTINF:-1 tvg-id="NickComedyCentral+1.de" tvg-name="Nick/Comedy Central+1" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/KINDER/NICK COMEDY CENTRAL+1.png" group-title="DE",Nick/Comedy Central+1
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025194&extension=ts&play_token=m8slBLM9be
+#EXTINF:-1 tvg-id="phoenix.de" tvg-name="phoenix" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/PHOENIX.png" group-title="DE",phoenix
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025134&extension=ts&play_token=Y0UAbnuRNX
+#EXTINF:-1 tvg-id="n-tv.de" tvg-name="n-tv" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/N-TV.png" group-title="DE",n-tv
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025133&extension=ts&play_token=aPMhxx5low
+#EXTINF:-1 tvg-id="WELT.de" tvg-name="WELT" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/WELT.png" group-title="DE",WELT
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025132&extension=ts&play_token=zYyvF5mLsS
+#EXTINF:-1 tvg-id="N24Doku.de" tvg-name="N24 Doku" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/N24 DOKU.png" group-title="DE",N24 Doku
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025152&extension=ts&play_token=2PHtjNtBPk
+#EXTINF:-1 tvg-id="ARTE.de" tvg-name="arte" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ARTE.png" group-title="DE",arte
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025137&extension=ts&play_token=nFx6Cg8DqS
+#EXTINF:-1 tvg-id="3sat.de" tvg-name="3Sat" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/3SAT.png" group-title="DE",3Sat
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025131&extension=ts&play_token=j26EaGDkRA
+#EXTINF:-1 tvg-id="ARD-alpha.de" tvg-name="ARD-alpha" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ARD-ALPHA.png" group-title="DE",ARD-alpha
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025149&extension=ts&play_token=BrIok1REAS
+#EXTINF:-1 tvg-id="tagesschau24.de" tvg-name="tagesschau 24" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/TAGESSCHAU24HD.png" group-title="DE",tagesschau 24
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=447&extension=ts&play_token=1SN77ZMmIJ
+#EXTINF:-1 tvg-id="ZDFinfo.de" tvg-name="zdf info" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ZDF INFO.png" group-title="DE",zdf info
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025150&extension=ts&play_token=QyeoQfTg2u
+#EXTINF:-1 tvg-id="zdf_neo.de" tvg-name="zdf NEO" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ZDF NEO.png" group-title="DE",zdf NEO
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025136&extension=ts&play_token=x5pCkP4nTR
+#EXTINF:-1 tvg-id="dokusat.de" tvg-name="Dokusat" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/DOKUSAT.png" group-title="DE",Dokusat
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025348&extension=ts&play_token=MBeFuyTbfy
+#EXTINF:-1 tvg-id="13THSTREET.de" tvg-name="13th Street" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/13TH STREET.png" group-title="SKY",13th Street
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025231&extension=ts&play_token=MGKaO31Fbv
+#EXTINF:-1 tvg-id="AnimalPlanet.de" tvg-name="Animal Planet" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/ANIMAL PLANET.png" group-title="SKY",Animal Planet
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025255&extension=ts&play_token=BB8OzXe1HE
+#EXTINF:-1 tvg-id="AXNBlack.de" tvg-name="AXN Black" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/AXN BLACK.png" group-title="SKY",AXN Black
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025232&extension=ts&play_token=mBbwVI3E3i
+#EXTINF:-1 tvg-id="AXNWhite.de" tvg-name="AXN White" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/AXN WHITE.png" group-title="SKY",AXN White
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025234&extension=ts&play_token=cJJUJSeZja
+#EXTINF:-1 tvg-id="CartoonNetwork.de" tvg-name="Cartoon Network" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/KINDER/CARTOON NETWORK.png" group-title="SKY",Cartoon Network
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025197&extension=ts&play_token=H3CPLyR6Jf
+#EXTINF:-1 tvg-id="Discovery.de" tvg-name="Discovery Channel" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/DISCOVERY CHANNEL.png" group-title="SKY",Discovery Channel
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025252&extension=ts&play_token=FwyWa0UrnL
+#EXTINF:-1 tvg-id="DisneyChannel.de" tvg-name="Disney Channel" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/KINDER/DISNEY CHANNEL.png" group-title="SKY",Disney Channel
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025204&extension=ts&play_token=TqgbveFf5d
+#EXTINF:-1 tvg-id="HISTORY.de" tvg-name="History Channel" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/HISTORY CHANNEL.png" group-title="SKY",History Channel
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025254&extension=ts&play_token=i64AozC7GG
+#EXTINF:-1 tvg-id="KinoweltTV.de" tvg-name="Kinowelt TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/KINOWELT TV.png" group-title="SKY",Kinowelt TV
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025230&extension=ts&play_token=xI4cfYDmDo
+#EXTINF:-1 tvg-id="NationalGeographic.de" tvg-name="National Geographic" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/NATIONAL GEOGRAPHIC.png" group-title="SKY",National Geographic
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025250&extension=ts&play_token=cU0RS51S85
+#EXTINF:-1 tvg-id="76774" tvg-name="SKY Atlantic" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY ATLANTIC.png" group-title="SKY",SKY Atlantic
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025218&extension=ts&play_token=AFwfkrs7jQ
+#EXTINF:-1 tvg-id="SkyCinemaAction.de" tvg-name="SKY Cinema Action" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA ACTION.png" group-title="SKY",SKY Cinema Action
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025212&extension=ts&play_token=vBgvrxbeag
+#EXTINF:-1 tvg-id="SkyCinemaClassics.de" tvg-name="SKY Cinema Classics" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA CLASSICS.png" group-title="SKY",SKY Cinema Classics
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025215&extension=ts&play_token=kphVsw5c7p
+#EXTINF:-1 tvg-id="438465" tvg-name="SKY Cinema Family" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA FAMILY.png" group-title="SKY",SKY Cinema Family
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025214&extension=ts&play_token=hFWxlVAKvh
+#EXTINF:-1 tvg-id="SkyCinemaHighlights.de" tvg-name="SKY Cinema Highlights" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA HIGHLIGHTS.png" group-title="SKY",SKY Cinema Highlights
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025213&extension=ts&play_token=ExXIoBLGx0
+#EXTINF:-1 tvg-id="SkyCinemaPremiere.de" tvg-name="SKY Cinema Premieren" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA PREMIEREN.png" group-title="SKY",SKY Cinema Premieren
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025211&extension=ts&play_token=B8dB7hB7YP
+#EXTINF:-1 tvg-id="SkyDocumentaries.de" tvg-name="SKY Documentaries" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/SKY DOCUMENTARIES.png" group-title="SKY",SKY Documentaries
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025248&extension=ts&play_token=pvEZs209Hm
+#EXTINF:-1 tvg-id="76663" tvg-name="SKY Krimi" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY KRIMI.png" group-title="SKY",SKY Krimi
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025217&extension=ts&play_token=yzwc9e2d0p
+#EXTINF:-1 tvg-id="SkyNature.de" tvg-name="SKY Nature" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/SKY NATURE.png" group-title="SKY",SKY Nature
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025249&extension=ts&play_token=P8IAZgpxYw
+#EXTINF:-1 tvg-id="SkyOne.de" tvg-name="SKY One" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY ONE.png" group-title="SKY",SKY One
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025210&extension=ts&play_token=cxCEGC0fk0
+#EXTINF:-1 tvg-id="562033" tvg-name="SKY Replay" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY REPLAY.png" group-title="SKY",SKY Replay
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025219&extension=ts&play_token=63hqL1hzYc
+#EXTINF:-1 tvg-id="SkyShowcase.de" tvg-name="SKY Showcase" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY SHOWCASE.png" group-title="SKY",SKY Showcase
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025216&extension=ts&play_token=UmoQpouXB8
+#EXTINF:-1 tvg-id="SpiegelGeschichte.de" tvg-name="Spiegel Geschichte" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/SPIEGEL GESCHICHTE.png" group-title="SKY",Spiegel Geschichte
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025259&extension=ts&play_token=YXQnGlkPDF
+#EXTINF:-1 tvg-id="UniversalTV.de" tvg-name="Universal TV" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/UNIVERSAL TV.png" group-title="SKY",Universal TV
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025229&extension=ts&play_token=Ft9Pp90WDW
+#EXTINF:-1 tvg-id="WarnerTVComedy.de" tvg-name="Warner TV Comedy" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/WARNER TV COMEDY.png" group-title="SKY",Warner TV Comedy
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025226&extension=ts&play_token=2LtoMfE3yG
+#EXTINF:-1 tvg-id="WarnerTVFilm.de" tvg-name="Warner TV Film" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/WARNER TV FILM.png" group-title="SKY",Warner TV Film
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025227&extension=ts&play_token=x920Y9svdI
+#EXTINF:-1 tvg-id="WarnerTVSerie.de" tvg-name="Warner TV Serie" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/WARNER TV SERIE.png" group-title="SKY",Warner TV Serie
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025228&extension=ts&play_token=Y9VhJAjIaq
+#EXTINF:-1 tvg-id="wedomovies.de" tvg-name="WEDO Movies" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/UNTERHALTUNG/WEDO MOVIES.png" group-title="SKY",WEDO Movies
+http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025236&extension=ts&play_token=4zEiH5ZRrI
