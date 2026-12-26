@@ -1,5 +1,5 @@
 ﻿#EXTM3U
-#EXTINF:-1 tvg-id="ARD.de" tvg-name="Das Erste" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/DAS ERSTE.png" group-title="DE",Das Erste
+#EXTINF:-1 tvg-id="DasErste.dee" tvg-name="Das Erste" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/DAS ERSTE.png" group-title="DE",Das Erste
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025123&extension=ts&play_token=kdQG4NAgSL
 #EXTINF:-1 tvg-id="ZDF.de" tvg-name="ZDF" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/ALLGEMEINES/ZDF.png" group-title="DE",ZDF
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025124&extension=ts&play_token=WpOV7fPn5t
