@@ -83,13 +83,13 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=10252
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025230&extension=ts&play_token=xI4cfYDmDo
 #EXTINF:-1 tvg-id="NationalGeographic.de" tvg-name="National Geographic" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/NATIONAL GEOGRAPHIC.png" group-title="SKY",National Geographic
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025250&extension=ts&play_token=cU0RS51S85
-#EXTINF:-1 tvg-id="76774" tvg-name="SKY Atlantic" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY ATLANTIC.png" group-title="SKY",SKY Atlantic
+#EXTINF:-1 tvg-id="SkyAtlantic.de" tvg-name="SKY Atlantic" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY ATLANTIC.png" group-title="SKY",SKY Atlantic
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025218&extension=ts&play_token=AFwfkrs7jQ
 #EXTINF:-1 tvg-id="SkyCinemaAction.de" tvg-name="SKY Cinema Action" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA ACTION.png" group-title="SKY",SKY Cinema Action
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025212&extension=ts&play_token=vBgvrxbeag
 #EXTINF:-1 tvg-id="SkyCinemaClassics.de" tvg-name="SKY Cinema Classics" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA CLASSICS.png" group-title="SKY",SKY Cinema Classics
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025215&extension=ts&play_token=kphVsw5c7p
-#EXTINF:-1 tvg-id="438465" tvg-name="SKY Cinema Family" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA FAMILY.png" group-title="SKY",SKY Cinema Family
+#EXTINF:-1 tvg-id="SkyCinemaFamily.de" tvg-name="SKY Cinema Family" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA FAMILY.png" group-title="SKY",SKY Cinema Family
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025214&extension=ts&play_token=hFWxlVAKvh
 #EXTINF:-1 tvg-id="SkyCinemaHighlights.de" tvg-name="SKY Cinema Highlights" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY CINEMA HIGHLIGHTS.png" group-title="SKY",SKY Cinema Highlights
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025213&extension=ts&play_token=ExXIoBLGx0
@@ -97,13 +97,13 @@ http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=10252
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025211&extension=ts&play_token=B8dB7hB7YP
 #EXTINF:-1 tvg-id="SkyDocumentaries.de" tvg-name="SKY Documentaries" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/SKY DOCUMENTARIES.png" group-title="SKY",SKY Documentaries
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025248&extension=ts&play_token=pvEZs209Hm
-#EXTINF:-1 tvg-id="76663" tvg-name="SKY Krimi" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY KRIMI.png" group-title="SKY",SKY Krimi
+#EXTINF:-1 tvg-id="SkyKrimi.de" tvg-name="SKY Krimi" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY KRIMI.png" group-title="SKY",SKY Krimi
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025217&extension=ts&play_token=yzwc9e2d0p
 #EXTINF:-1 tvg-id="SkyNature.de" tvg-name="SKY Nature" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/NATUR/SKY NATURE.png" group-title="SKY",SKY Nature
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025249&extension=ts&play_token=P8IAZgpxYw
 #EXTINF:-1 tvg-id="SkyOne.de" tvg-name="SKY One" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY ONE.png" group-title="SKY",SKY One
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025210&extension=ts&play_token=cxCEGC0fk0
-#EXTINF:-1 tvg-id="562033" tvg-name="SKY Replay" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY REPLAY.png" group-title="SKY",SKY Replay
+#EXTINF:-1 tvg-id="SkyReplay.de" tvg-name="SKY Replay" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY REPLAY.png" group-title="SKY",SKY Replay
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025219&extension=ts&play_token=63hqL1hzYc
 #EXTINF:-1 tvg-id="SkyShowcase.de" tvg-name="SKY Showcase" tvg-logo="http://picon.tivi-ott.net:25461/picon/GERMANY/FILME/SKY SHOWCASE.png" group-title="SKY",SKY Showcase
 http://line.watchtivo-8k.com:80/play/live.php?mac=A0:BB:3E:00:10:06&stream=1025216&extension=ts&play_token=UmoQpouXB8
